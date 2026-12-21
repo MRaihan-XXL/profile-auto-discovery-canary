@@ -1,2 +1,5 @@
 # profile-auto-discovery-canary
-Temporary automation test repository for profile auto-discovery verification
+
+This is a temporary public automation test repository used to verify automatic profile repository discovery, catalog classification, and README integration.
+
+It will be deleted immediately after the verification run.
